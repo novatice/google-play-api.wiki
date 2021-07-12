@@ -1,0 +1,3 @@
+Afin de mettre à jour google-play-api, il suffit de récuperer les nouveaux commits depuis [le dêpot parent](https://github.com/facundoolano/google-play-api) puis, une fois cette opération effectuée, créer une nouvelle version du paquet nos-edutice-kit-applications. Le container contenant l'application sera automatiquement recréé à l'installation d'un paquet.
+
+Attention à ne pas oublier de réécrire les tests Shinken sur le serveur vpn2 : `/usr/lib/nagios/plugins/check_gpa`
